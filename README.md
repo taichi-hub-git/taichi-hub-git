@@ -6,7 +6,7 @@
 - 🤖 AI コーディングを日常的に活用。ただし **実行は AI に任せても、採否の判断は自分が握る**
 - 🌱 将来は、プロダクトに責任を持つ PM / PdM を目指しています
 
-🔗 Portfolio: **https://taichi-hub-git.github.io/**　｜　✉️ taichiyumi810@gmail.com　｜　📍 Osaka, Japan
+🔗 **Portfolio:** [taichi-hub-git.github.io](https://taichi-hub-git.github.io/) &nbsp;|&nbsp; ✉️ [taichiyumi810@gmail.com](mailto:taichiyumi810@gmail.com) &nbsp;|&nbsp; 📍 Osaka, Japan
 
 ### 🛠 Projects
 
