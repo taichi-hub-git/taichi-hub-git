@@ -16,7 +16,7 @@
 | [**past me**](https://github.com/taichi-hub-git/past-me) | 1週間前の自分の行動をアバターで再生し、「過去の自分」と並走する行動記録アプリ | Expo, Hono, Drizzle, PostgreSQL, Turborepo |
 | [**study_help**](https://github.com/taichi-hub-git/study_help) | 講義 PDF から要約・クイズ・フラッシュカード・マインドマップを生成するテスト対策アプリ | Next.js, Gemini API, SQLite |
 | [**Lenovo Config Checker**](https://github.com/taichi-hub-git/Lenovo-Checker) | サーバー構成の要件確認を AI で効率化する業務改善アプリ（長期インターンで企画・開発） | React, TypeScript, Gemini API |
-| [**CARAT**](https://github.com/taichi-hub-git/carat) | AI の分身が自分の「B面」を SNS で表現する AI ペルソナ SNS（GDGoC ハッカソン・4人チーム） | Flutter, Go, Firebase, Gemini API |
+| [**CARAT**](https://github.com/taichi-hub-git/carat) | AI の分身が自分の「B面」を SNS で表現する AI ペルソナ SNS（GDGoC ハッカソン・4人チーム。企画・UI 担当） | Flutter, Go, Firebase, Gemini API |
 
 ### 💼 Experience
 
@@ -24,6 +24,7 @@
 - **BEENOS株式会社（Buyee）** — 2026年9月：検証用 DB を本番相当の規模にするための要件定義
 - **Sky株式会社** — 2026年8月：ペルソナに合わせた翻訳エージェントの開発
 - **株式会社マイナビ** — 2026年8月：企画・要件定義・ベンダー折衝の上流工程を体験
+- **TECH-BASE** — 1か月・6人チームのリーダー：PHP で掲示板サイトを開発し、ポイント制のチーム対抗戦で **優勝**
 
 ### 🧰 Tech Stack
 
