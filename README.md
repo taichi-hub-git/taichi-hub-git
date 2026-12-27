@@ -14,7 +14,7 @@
 
 | アプリ | 内容 | 技術 |
 | --- | --- | --- |
-| **Pond** | 集中している間だけ、魚が海を潜る作業アプリ。責めない、比べない（相方と2人で開発） | SwiftUI, Metal, Blender |
+| **ラフスイム** | 集中している間だけ、魚が海を潜る作業アプリ。責めない、比べない（相方と2人で開発） | SwiftUI, Metal, Blender |
 | **満足遅延** | 動画や SNS を見ている時間を、しずくが育つ姿で見せる | SwiftUI, Metal |
 | **集中の筋トレ** | 作業すると体が締まり、SNS を見るとふっくらする | SwiftUI, Metal |
 | **焦らせるToDo** | ふつうの ToDo の中で、使いたくないアプリを逆に「使ってください」と急かす | SwiftUI, Metal |
@@ -23,7 +23,7 @@
 
 | プロジェクト | 内容 | 技術 |
 | --- | --- | --- |
-| [**Dopa Dive**](https://github.com/taichi-hub-git/dopa-dive) | いまの Pond の前の形。潜った時間だけ相棒の魚が育つ作業アプリ | Expo / React Native, Hono, PostgreSQL, PWA, Blender |
+| [**Dopa Dive**](https://github.com/taichi-hub-git/dopa-dive) | いまのラフスイムの前の形。潜った時間だけ相棒の魚が育つ作業アプリ | Expo / React Native, Hono, PostgreSQL, PWA, Blender |
 | [**Lenovo Config Checker**](https://github.com/taichi-hub-git/Lenovo-Checker) | サーバー構成の要件確認を AI で効率化する業務改善アプリ（長期インターンで企画・開発） | React, TypeScript, Gemini API |
 | [**CARAT**](https://github.com/taichi-hub-git/carat) | AI の分身が自分の「B面」を SNS で表現する AI ペルソナ SNS（GDGoC ハッカソン・4人チーム。企画・UI 担当） | Flutter, Go, Firebase, Gemini API |
 | [**study_help**](https://github.com/taichi-hub-git/study_help) | 講義 PDF から要約・クイズ・フラッシュカード・マインドマップを生成するテスト対策アプリ | Next.js, Gemini API, SQLite |
